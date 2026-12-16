@@ -47,6 +47,16 @@ npm install
 npm start
 ```
 
+### Local development
+
+After installing dependencies, run the dev script to start Vite (port 3000) and the backend (port 8080) together:
+
+```bash
+./dev.sh
+```
+
+It requires Node.js 22+, and fills in development-only defaults for `TOKEN_SECRET` and `TMDB_API_KEY` when they aren't set. Override `PORT` or `VITE_PORT` to change ports.
+
 ### pnpm
 
 If you're using pnpm, run the following commands:
